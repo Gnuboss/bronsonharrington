@@ -2,8 +2,9 @@
 title: Why core updates keep knocking your site back
 seoTitle: "Core Update Traffic Drops: Why They Repeat and What to Fix"
 description: Rankings fall with every core update? The symptoms, the usual causes and the fixes in order, built around E-E-A-T, trust and reputation.
-answer: Core updates are broad changes, not penalties, so a repeat drop usually means the site's overall trust is weaker than what ranks above it. Google says trust is the most important part of E-E-A-T. Confirm the timing, rule out technical causes, then audit who is behind the content, whether it is accurate, and what others say about you.
+answer: Core updates are broad changes, not penalties, so a repeat drop usually means the site's overall trust is weaker than what ranks above it. Google says trust is the most important part of E-E-A-T. Confirm the timing, rule out technical causes, then audit who is behind the content, whether it is accurate, what others say about you, and whether your brand is described the same way everywhere.
 date: 2026-11-28
+updated: 2026-11-28
 problem: Every core update knocks us back
 fix: C03
 stage: domination
@@ -18,9 +19,15 @@ faq:
     a: Google says changes can take effect within days, but it could take several months for its systems to learn and confirm that a site has improved. If nothing moves after a few months, recovery may have to wait for the next core update. Smaller unannounced core updates also happen between the named ones.
   - q: Do gambling, finance and health sites get treated differently?
     a: Yes. Google applies the term YMYL, Your Money or Your Life, to topics that can significantly affect health, finances, safety or well-being, and says its systems give even more weight to content that aligns with strong E-E-A-T for them. Accuracy, authorship and accountability matter more there.
+  - q: What is entity consistency, and how is it like NAP?
+    a: In local search, NAP consistency means your name, address and phone number match everywhere they are listed, so engines can tie the listings to one business. Entity consistency applies the same idea to a brand, so its name, description, people, licences and profiles should read the same wherever they appear, including places that feed AI assistants. Google's own documentation supports this for Google; for other assistants there is less published guidance, so I treat it as the sensible default.
   - q: Should I change things while an update is rolling out?
     a: Wait until it finishes. Google points to the Search Status Dashboard for the start and end dates, and advises against drastic action for small drops. Use the rollout window to audit, then make changes once you know the update is complete.
 sources:
+  - title: Organization structured data
+    url: https://developers.google.com/search/docs/appearance/structured-data/organization
+    publisher: Google Search Central
+    date: "last updated 15 September 2026"
   - title: Google Search's core updates and your website
     url: https://developers.google.com/search/updates/core-updates
     publisher: Google Search Central
@@ -66,6 +73,10 @@ Content that restates what everyone else says has nothing that marks it as writt
 
 Authority is partly what other people say about you. This is my judgment rather than something Google specifies: a site that only talks about itself has little independent evidence that it is trusted, and that is a likely reason it loses ground when systems are tuned to reward reliability. To test, search for your brand and author names and see who else is talking about you, and what they say.
 
+### Your brand is described differently in different places
+
+In local search, NAP consistency means the name, address and phone number match across every listing, so a search engine can tie them to one business. The same logic applies to a brand. If the name, one-line description, author bios, licence details, logo and social profiles differ from place to place, a system has to guess which version is you, and a system that quotes you will quote whichever one it finds. Google's Organization structured data exists to help it understand an organisation's details and tell it apart from others, and Google asks for the same name as the site name. Other assistants publish less guidance, so for them this is my reasoning rather than a documented rule. To test, list your brand name, description, key people, licences, address and logo as they appear on your site, your social profiles, directories and press, and count how many versions there are.
+
 ### The site as a whole isn't clearly helpful
 
 Google says to assess the site overall, not just individual pages, and to ask whether it delivers content that is helpful, reliable and people first. Batches of thin or near-identical pages, which I cover in [why similar pages don't get indexed](/solutions/why-similar-pages-dont-get-indexed/), drag down how the whole site reads. To test, sort your pages by traffic and look honestly at the bottom half.
@@ -80,7 +91,7 @@ For YMYL topics, Google says its systems give even more weight to content that a
 
 ## Remedies
 
-Work through these in order. Steps 1 and 2 stop you fixing the wrong thing.
+Work through these in order. Steps 1 and 2 stop you fixing the wrong thing, and step 7 carries your trust signals beyond Google into the assistants.
 
 ### 1. Confirm the timing and rule out technical causes
 
@@ -106,21 +117,25 @@ Add first-hand detail, original data, worked examples and screenshots that only 
 
 State offers, terms, prices and claims once, dated, and worded the same everywhere. Remove or update pages that disagree with each other.
 
-### 7. Build reputation away from your own site
+### 7. Establish one consistent entity
 
-Earn mentions, reviews and references from sites your audience trusts. A few that are credible and relevant do more than many that aren't. Use one brand name, one author bio and one short description everywhere you appear.
+Write a single entity record: the brand and legal name, one-line description, key people with the same bios, licence or registration details, address, logo and official profiles. Match your own site and profiles to it first. Add Organization markup with the same name and links to your official profiles. Then audit directories, partner pages and press, ask for corrections where the details differ, and recheck quarterly. This is the NAP discipline from local search, applied to every place your brand is described, including the sources AI assistants draw on.
 
-### 8. Cut or merge what doesn't help
+### 8. Build reputation away from your own site
+
+Earn mentions, reviews and references from sites your audience trusts. A few that are credible and relevant do more than many that aren't, and they are more useful when they describe you the way your entity record does.
+
+### 9. Cut or merge what doesn't help
 
 Merge thin pages into stronger ones and redirect them. A smaller site where every page earns its place reads better as a whole.
 
-### 9. Track against the update calendar for months
+### 10. Track against the update calendar for months
 
 Log update dates beside traffic, and judge progress over months. Google says it can take several months for its systems to confirm that a site has improved, and that recovery may wait for the next core update.
 
 ## From my work
 
-I treat reputation, authority and trust as the base of organic visibility, not a layer to add after the technical and content work. That is my view, formed over years in iGaming, fintech, health and legal markets, where trust is scrutinised hardest. My position is that a site can be fast, well structured and full of content, and still lose ground in each update if there is little to show who stands behind it, whether it is accurate, and what others say about it.
+I treat reputation, authority and trust as the base of organic visibility, not a layer to add after the technical and content work. That is my view, formed over years in iGaming, fintech, health and legal markets, where trust is scrutinised hardest. It now reaches beyond traditional search engines: establishing consistent entity information is, to me, the equivalent of NAP consistency in local search, applied wherever a brand is described, including AI assistants. My position is that a site can be fast, well structured and full of content, and still lose ground in each update if there is little to show who stands behind it, whether it is accurate, and what others say about it.
 
 I'm not publishing a before-and-after case on this page. It is a working position, supported by what Google states about trust and YMYL topics, and it isn't a measured result from one site.
 

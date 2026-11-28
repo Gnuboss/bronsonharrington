@@ -1,6 +1,6 @@
 {
  "path": "~/solutions/core-updates",
- "caption": "Rankings fall with every core update? Google says trust is the most important part of E-E-A-T. Here's how to audit who is behind your content, how accurate it is, and what others say about you. Which part is weakest on your site?",
+ "caption": "Rankings fall with every core update? Google says trust is the most important part of E-E-A-T. Here's how to audit who is behind your content, how accurate it is, and what others say about you. It's now also about being described consistently beyond Google, the NAP of AI search. Which part is weakest on your site?",
  "slides": [
   {
    "type": "hook",
@@ -49,6 +49,15 @@
   },
   {
    "type": "text",
+   "kicker": "BEYOND GOOGLE",
+   "title": "NAP, for AI.",
+   "paras": [
+    "Local search rewards a name, address and phone that match everywhere. A brand needs the same: **name, description, people, licences, profiles**."
+   ],
+   "test": "Compare your brand details across site, profiles and directories."
+  },
+  {
+   "type": "text",
    "kicker": "THE SELF-CHECK",
    "title": "Who. How. Why.",
    "paras": [
@@ -74,9 +83,10 @@
    "ordered": true,
    "items": [
     "Confirm timing, rule out **technical** causes",
-    "Wait for the rollout to finish before changing things",
+    "Wait for the rollout to finish",
     "Audit key pages with Who, How, Why",
-    "Fix authorship, experience and **accuracy**"
+    "Fix authorship, experience and **accuracy**",
+    "Write **one entity record** and match everything to it"
    ]
   },
   {
@@ -85,7 +95,7 @@
    "title": "Build it outward.",
    "items": [
     "**Reputation:** earn mentions and reviews from sites your audience trusts",
-    "**One entity:** same brand name, bio and description everywhere",
+    "**Entity audit:** directories, partners and press describe you as your record does",
     "**Prune:** merge thin pages so every page earns its place"
    ]
   },

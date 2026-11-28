@@ -4,6 +4,7 @@ seoTitle: Why Isn't My Site Cited in AI Answers? Causes and Fixes
 description: Your competitors appear in AI answers and you don't. The symptoms, the four usual causes and the fixes in order, with data and a real example.
 answer: Most sites missing from AI answers have one of five problems. The page isn't eligible to show with a snippet, the answer is buried, the content is hard to crawl, the brand has few trust signals, or the category itself isn't defined. Check eligibility first, then define your category and lead with the answer.
 date: 2026-11-23
+updated: 2026-11-28
 problem: We don't show up in AI answers
 fix: V05
 stage: domination
@@ -96,7 +97,7 @@ Serve the answer text in the HTML the server sends. If your platform can't do th
 
 ### 6. Build one consistent entity
 
-Use one brand name, one author bio and one short description everywhere you appear. Mark up the organisation and author with schema so the details match. It isn't required for Google's AI features, but it keeps the signals consistent for people and machines alike.
+Use one brand name, one author bio and one short description everywhere you appear. It is the same discipline as NAP consistency in local search, applied to every place your brand is described. Mark up the organisation and author with schema so the details match. It isn't required for Google's AI features, but it keeps the signals consistent for people and machines alike.
 
 ### 7. Earn mentions where your buyers read
 
