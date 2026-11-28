@@ -19,6 +19,7 @@ This site is his personal site: field notes, builds (lab) and the Growth OS fram
 - [Why your site isn't cited in AI answers](https://bronson.co.za/solutions/why-your-site-isnt-cited-in-ai-answers/): symptoms, causes and fixes for missing from AI answers, with data from Ahrefs and Google and a worked example (the Growth Architect, Costa Rica category).
 - [Traffic drop after a site migration](https://bronson.co.za/solutions/traffic-drop-after-a-site-migration/): why rankings fall after a domain move or rebrand, how to build a page-to-page redirect map, and a worked client example.
 - [Why similar pages don't get indexed](https://bronson.co.za/solutions/why-similar-pages-dont-get-indexed/): why service, location, promotion and game pages get clustered as near copies and skipped, with a hub-and-spoke fix.
+- [Why core updates keep knocking your site back](https://bronson.co.za/solutions/why-core-updates-keep-knocking-your-site-back/): why rankings drop with each core update, built around E-E-A-T, trust and reputation, with Google's guidance on recovery.
 
 ## Documents
 

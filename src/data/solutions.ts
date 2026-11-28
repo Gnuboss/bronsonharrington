@@ -67,7 +67,7 @@ export const groups: Group[] = [
     problems: [
       { problem: "We don't show up in AI answers", fix: 'V05', why: 'A site answer engines can read, quote and trust, so you are cited and recommended.', guide: 'why-your-site-isnt-cited-in-ai-answers' },
       { problem: 'Good results faded after the work stopped', fix: 'domination', why: 'Compounding authority and measurement systems that keep gains from eroding.' },
-      { problem: 'Every core update knocks us back', fix: 'C03', why: 'Authority and trust signals strong enough to hold through updates, with early warning when they weaken.' },
+      { problem: 'Every core update knocks us back', fix: 'C03', why: 'Authority and trust signals strong enough to hold through updates, with early warning when they weaken.' , guide: 'why-core-updates-keep-knocking-your-site-back' },
       { problem: 'Plenty of visitors, too few enquiries', fix: 'W02', why: 'Experience, messaging and calls to action improved so attention turns into revenue.' },
       { problem: 'We need senior direction, not another agency', fix: 'S06', why: 'Growth leadership embedded in the team, part-time, across every stage.' },
     ],

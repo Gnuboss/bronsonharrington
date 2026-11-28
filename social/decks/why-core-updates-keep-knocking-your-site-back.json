@@ -1,0 +1,133 @@
+{
+ "path": "~/solutions/core-updates",
+ "caption": "Rankings fall with every core update? Google says trust is the most important part of E-E-A-T. Here's how to audit who is behind your content, how accurate it is, and what others say about you. Which part is weakest on your site?",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "$ diagnose --core-update",
+   "title": "Every core update **knocks you back.**",
+   "sub": "It usually comes down to trust."
+  },
+  {
+   "type": "list",
+   "kicker": "SYMPTOMS",
+   "title": "Sound familiar?",
+   "items": [
+    "Traffic fell after a confirmed core update, **more than once**",
+    "The drop spreads across many pages, not one section",
+    "Thinner or older competitors now sit above you",
+    "Few outside mentions, links or reviews"
+   ]
+  },
+  {
+   "type": "quote",
+   "kicker": "GOOGLE SAYS",
+   "quote": "Of these aspects, trust is most important.",
+   "cite": "Google Search Central · Creating helpful, reliable, people-first content",
+   "text": "E-E-A-T isn't a ranking factor itself. It describes what the systems try to **reward**."
+  },
+  {
+   "type": "text",
+   "kicker": "FIRST",
+   "title": "It may not be a fault.",
+   "paras": [
+    "Google says core updates are broad and don't target sites, and a drop doesn't mean you did something wrong. Other content may simply rank higher now.",
+    "For small drops: **no drastic action.**"
+   ],
+   "test": "Match the drop to the update dates on Google's Search Status Dashboard."
+  },
+  {
+   "type": "list",
+   "kicker": "CAUSES · TRUST SIGNALS",
+   "title": "Where trust leaks.",
+   "items": [
+    "**Unclear who is behind it:** no owner, contact or accountable author",
+    "**No visible experience:** nothing only a practitioner could write",
+    "**Thin reputation:** few independent mentions (my judgment)",
+    "**Inconsistent facts:** offers and claims that disagree"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "THE SELF-CHECK",
+   "title": "Who. How. Why.",
+   "paras": [
+    "**Who** wrote it? Is there a byline and a real bio?",
+    "**How** was it made? Is automation or AI use clear where readers expect it?",
+    "**Why** does it exist? Google calls this perhaps the most important question."
+   ],
+   "test": "Open ten key pages. How many pass all three?"
+  },
+  {
+   "type": "text",
+   "kicker": "HIGH STAKES",
+   "title": "Gambling, finance, health.",
+   "paras": [
+    "Google applies YMYL to topics that can affect health, finances, safety or well-being.",
+    "For them, its systems give **even more weight** to strong E-E-A-T. An outdated offer or contradictory term is a bigger risk."
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "THE FIX · IN ORDER",
+   "title": "Rebuild trust.",
+   "ordered": true,
+   "items": [
+    "Confirm timing, rule out **technical** causes",
+    "Wait for the rollout to finish before changing things",
+    "Audit key pages with Who, How, Why",
+    "Fix authorship, experience and **accuracy**"
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "THEN",
+   "title": "Build it outward.",
+   "items": [
+    "**Reputation:** earn mentions and reviews from sites your audience trusts",
+    "**One entity:** same brand name, bio and description everywhere",
+    "**Prune:** merge thin pages so every page earns its place"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "MY POSITION",
+   "title": "Trust is the base.",
+   "paras": [
+    "Reputation, authority and trust are the foundation of organic visibility, not a layer added after the technical and content work.",
+    "In iGaming, fintech, health and legal markets, trust is **scrutinised hardest**."
+   ],
+   "note": "A working position, not one measured case."
+  },
+  {
+   "type": "text",
+   "kicker": "EXPECT",
+   "title": "Recovery takes months.",
+   "paras": [
+    "Google says changes can show in days, but it can take **several months** for its systems to confirm a site has improved.",
+    "Without movement after a few months, it may wait for the next core update."
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "TRY IT TODAY · 20 MIN",
+   "title": "Audit your trust.",
+   "ordered": true,
+   "items": [
+    "Pick your ten most important pages",
+    "Check each: **named author**, bio, and a reason to be believed",
+    "Check key facts are **dated and consistent** everywhere",
+    "Search your brand. Who else is talking about you?"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "title": "Which part is weakest?",
+   "ask": "Tell me in the comments.",
+   "sub": "Authorship, experience, accuracy or reputation? I'll point you to the first fix.",
+   "secondary": "Full breakdown, FAQs and sources: first comment.",
+   "url": "bronson.co.za/solutions/why-core-updates-keep-knocking-your-site-back/"
+  }
+ ]
+}
