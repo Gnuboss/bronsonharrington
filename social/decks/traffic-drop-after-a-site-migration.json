@@ -1,0 +1,98 @@
+{
+ "path": "~/solutions/migration-traffic-drop",
+ "caption": "Traffic fell after a domain move, rebrand or redesign? Look at where the old URLs end up before you look at anything else. Full breakdown with FAQs in the first comment.",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "$ diagnose --migration",
+   "title": "Traffic fell after the migration?",
+   "sub": "Check where the **old URLs** go before anything else."
+  },
+  {
+   "type": "list",
+   "kicker": "SYMPTOMS",
+   "title": "You probably have this if:",
+   "items": [
+    "Traffic fell from launch day and hasn't come back after a few weeks",
+    "Pages that ranked no longer show for their main queries",
+    "Many old URLs now land on the **same page**, usually the home page",
+    "Domain, design, URLs and brand all changed at once"
+   ]
+  },
+  {
+   "type": "quote",
+   "kicker": "GOOGLE SAYS",
+   "quote": "Don't redirect many old URLs to one irrelevant single URL destination, such as the home page of the new site.",
+   "cite": "Google Search Central · How to move a site",
+   "text": "Such redirects can be treated as **soft 404s**."
+  },
+  {
+   "type": "text",
+   "kicker": "CAUSE 01 · THE COMMON ONE",
+   "title": "Everything redirected to the home page",
+   "paras": [
+    "Each old page had its own rankings and links. Redirecting them all to one place tells Google **none has a successor**."
+   ],
+   "test": "Request every old URL and record where it ends. A long run ending on one page is your cause."
+  },
+  {
+   "type": "list",
+   "kicker": "ALSO CHECK",
+   "title": "Four more suspects.",
+   "items": [
+    "Redirects missing, temporary or **chained**",
+    "Change of Address never filed for a domain move",
+    "Leftover **noindex**, robots block or old-domain canonicals",
+    "New pages no longer answer what the old ones did"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "BUT FIRST",
+   "title": "A short dip is normal.",
+   "paras": [
+    "Google says visibility may fluctuate during a move, and a small to medium site can take **a few weeks** for most pages to move.",
+    "It's a problem only when it doesn't recover once redirects and indexing are right."
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "THE FIX · IN ORDER",
+   "title": "Recover it.",
+   "ordered": true,
+   "items": [
+    "Build a **page-to-page** redirect map from sitemap, logs, CMS and top-linked pages",
+    "Permanent redirects (301/308), straight to the final URL",
+    "Pages with no replacement: 404 or 410, never the home page",
+    "Fix indexing blockers, file Change of Address, resubmit the sitemap"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "FROM MY WORK",
+   "title": "A client who did exactly this",
+   "paras": [
+    "New domain, rebrand, new structure, every old page sent to the home page. Rankings dropped.",
+    "We redirected **each old page to its equivalent**. Rankings returned within two to three weeks."
+   ],
+   "note": "One site. I can't separate this fix from normal settling."
+  },
+  {
+   "type": "text",
+   "kicker": "AFTER IT SETTLES",
+   "title": "Don't switch the redirects off.",
+   "paras": [
+    "Once new pages are indexed, tidy the table: remove chains and mistakes.",
+    "Google recommends keeping redirects **as long as possible, generally at least 1 year.**"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "FULL BREAKDOWN",
+   "title": "Causes, recovery steps, FAQs.",
+   "sub": "Sourced from Google's own guidance.",
+   "url": "bronson.co.za/solutions/traffic-drop-after-a-site-migration/",
+   "button": "Link in first comment"
+  }
+ ]
+}

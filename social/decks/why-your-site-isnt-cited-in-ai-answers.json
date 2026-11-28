@@ -1,0 +1,99 @@
+{
+ "path": "~/solutions/ai-answers",
+ "caption": "Your competitors show up in AI answers. You don't. Most of the time it's one of five things, and there's an order to check them in. Full breakdown with FAQs in the first comment.",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "$ diagnose --ai-answers",
+   "title": "Competitors in the AI answer. **You're not.**",
+   "sub": "Five usual reasons, in the order to check them."
+  },
+  {
+   "type": "list",
+   "kicker": "SYMPTOMS",
+   "title": "Sound familiar?",
+   "items": [
+    "Assistants name competitors, not you, for your buyer questions",
+    "You rank on page one, but the AI answer cites other pages",
+    "Your brand is rarely mentioned outside your own site",
+    "Search Console lists key pages as **not indexed**"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "RANKING ≠ CITED",
+   "stat": "37.9%",
+   "text": "of URLs cited in Google AI Overviews also ranked in the **top 10** for the query.",
+   "note": "Ahrefs, ~4M AI Overview URLs. Their July 2025 figure was about 76%, and they flag methodology changes. Either way: a page can be cited without ranking, and rank without being cited."
+  },
+  {
+   "type": "text",
+   "kicker": "CAUSE 01 · ELIGIBILITY",
+   "title": "The page was never eligible",
+   "paras": [
+    "Google says a page must be indexed and eligible for a snippet to appear as a supporting link in AI Overviews.",
+    "A stray **noindex**, a robots.txt block or a snippet restriction removes it before quality is even a question."
+   ],
+   "test": "URL Inspection in Search Console, then the page's meta robots."
+  },
+  {
+   "type": "text",
+   "kicker": "CAUSE 02 · EXTRACTION",
+   "title": "The answer is buried",
+   "paras": [
+    "History, definitions and context first, the point last. Nothing for a retrieval system to lift.",
+    "Answer in the first paragraph, under a heading phrased like the question."
+   ],
+   "test": "Read your top page's first 100 words. Do they answer the query alone?"
+  },
+  {
+   "type": "text",
+   "kicker": "CAUSE 03 · CATEGORY",
+   "title": "Your category isn't defined",
+   "paras": [
+    "Search “growth architect Costa Rica” and the results are mostly **architecture firms**.",
+    "If your term means something else to a search engine, it can't match you to the question."
+   ],
+   "test": "Search your service term plus your location. Who are the results about?"
+  },
+  {
+   "type": "list",
+   "kicker": "ALSO CHECK",
+   "title": "Two more.",
+   "items": [
+    "**Weak entity signals:** anonymous author, brand name written three ways, no mentions where buyers read",
+    "**Hidden from crawlers:** the answer only appears after JavaScript runs, common on turnkey platforms"
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "THE FIX · IN ORDER",
+   "title": "Work down the list.",
+   "ordered": true,
+   "items": [
+    "Confirm eligibility on every page you want cited",
+    "Rewrite top pages **answer-first**: a 40 to 60 word answer under a question heading",
+    "Define the category on one dedicated Q&A page",
+    "Keep every citable fact accurate, dated and consistent"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "FROM MY WORK",
+   "title": "What I did for my own category",
+   "paras": [
+    "I published a question-and-answer page defining “Growth Architect, Costa Rica”, plus a PDF restating it.",
+    "It now ranks for the term and I appear in **AI Overviews** for it."
+   ],
+   "note": "One site, one niche phrase, several changes at once. Not a promise for a crowded keyword."
+  },
+  {
+   "type": "cta",
+   "kicker": "FULL BREAKDOWN",
+   "title": "Causes, fixes, FAQs, sources.",
+   "sub": "Every claim here is sourced on the page.",
+   "url": "bronson.co.za/solutions/why-your-site-isnt-cited-in-ai-answers/",
+   "button": "Link in first comment"
+  }
+ ]
+}
