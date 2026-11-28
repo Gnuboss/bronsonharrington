@@ -20,6 +20,8 @@ faq:
     a: Run your 10 to 20 most important buyer questions through ChatGPT, Perplexity and Google in a private window. Log whether you are cited, which pages are, and which competitors appear. Repeat monthly. Dedicated tracking tools exist, but a manual log is a reasonable start.
   - q: How long do changes take to show up?
     a: Recrawling and reindexing can take days to weeks, and AI answers also vary between runs. Judge progress over several months of monthly checks, not a few days.
+  - q: Do different AI engines favour different sources?
+    a: In my working view, yes. Assistants tend to lean on different kinds of sources, and catering to each is a separate piece of work. I would do it after the basics, which are speed, accessibility and clear labelling of your content, because those apply to all of them. Google says its AI features need no special markup or files beyond being indexed and eligible to show a snippet.
   - q: Is this harder in regulated industries?
     a: Usually, yes. Topics where mistakes can harm people, such as health, money and gambling, tend to get more cautious treatment, and accuracy matters more because offers and terms get quoted. Keep authorship, claims and compliance information accurate, dated and consistent across your pages.
 sources:
@@ -95,15 +97,19 @@ Publish one dedicated page that states what the term means, how it differs from 
 
 Serve the answer text in the HTML the server sends. If your platform can't do that, put the pages that matter on a layer that can.
 
-### 6. Build one consistent entity
+### 6. Get the basics solid: speed, accessibility and labelled data
+
+Make pages fast, usable with assistive technology, and clearly labelled: sensible headings, descriptive link text, alt text on images, and structured data that matches what is on the page. None of this is a citation trick, and Google says no special markup is needed for its AI features. It is the foundation that makes the specific work possible, because a page that is slow, hard to use or poorly labelled is harder to crawl, read and quote accurately. Which sources each assistant leans on is a separate topic, and it is easier to take on once these basics are done.
+
+### 7. Build one consistent entity
 
 Use one brand name, one author bio and one short description everywhere you appear. It is the same discipline as NAP consistency in local search, applied to every place your brand is described. Mark up the organisation and author with schema so the details match. It isn't required for Google's AI features, but it keeps the signals consistent for people and machines alike.
 
-### 7. Earn mentions where your buyers read
+### 8. Earn mentions where your buyers read
 
 Original data, useful tools and expert commentary get cited by others. Aim for a few mentions on sites your audience trusts rather than many on sites they don't.
 
-### 8. Track monthly
+### 9. Track monthly
 
 Keep the buyer-question log going. Note which pages are cited and what changed in the month before.
 

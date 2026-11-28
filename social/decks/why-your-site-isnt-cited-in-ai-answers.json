@@ -66,6 +66,16 @@
    ]
   },
   {
+   "type": "text",
+   "kicker": "BASICS FIRST",
+   "title": "Speed. Access. Labels.",
+   "paras": [
+    "Fast pages, accessible to assistive tech, clearly labelled: headings, alt text, matching structured data.",
+    "Not a citation trick. The **foundation** for the specific work."
+   ],
+   "note": "Which sources each assistant favours is a separate topic."
+  },
+  {
    "type": "list",
    "kicker": "THE FIX · IN ORDER",
    "title": "Work down the list.",
