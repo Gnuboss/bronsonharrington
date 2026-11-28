@@ -1,0 +1,122 @@
+{
+ "path": "~/solutions/similar-pages-not-indexed",
+ "caption": "Service, location, promotion or game pages published but not indexed? Google groups near copies and shows one. Here's how to tell, and how to fix it with hubs and spokes. Which of your page types isn't getting indexed?",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "$ diagnose --not-indexed",
+   "title": "Pages published. **Not indexed.**",
+   "sub": "Why similar pages get skipped, and how to fix it."
+  },
+  {
+   "type": "list",
+   "kicker": "SYMPTOMS",
+   "title": "Sound familiar?",
+   "items": [
+    "Search Console says **Crawled, currently not indexed** for a whole batch",
+    "Pages came from one template, with the town, offer or game name swapped",
+    "A few are indexed, the rest never move",
+    "Your own pages compete for the same query"
+   ]
+  },
+  {
+   "type": "quote",
+   "kicker": "GOOGLE SAYS",
+   "quote": "If Google finds multiple pages that seem to be the same or the primary content very similar, it clusters them together.",
+   "cite": "Google Search Central · What is canonicalization",
+   "text": "It picks one as the canonical. The others are **not served in Search**."
+  },
+  {
+   "type": "text",
+   "kicker": "CAUSE 01 · NEAR COPIES",
+   "title": "A template with one word swapped",
+   "paras": [
+    "Pages that differ only by a name get clustered. Google indexes the most complete one.",
+    "Or a page is unique but **too thin** to keep."
+   ],
+   "test": "Compare two pages. Does the second say anything the first doesn't?"
+  },
+  {
+   "type": "list",
+   "kicker": "ALSO CHECK",
+   "title": "Three more.",
+   "items": [
+    "**Doorway pattern:** Google lists pages targeted at cities that funnel users to one page as an example",
+    "**Rewording at scale:** policy applies “no matter how it's created”",
+    "**No hub:** a pile of look-alike URLs, no clear hierarchy"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "SPORTSBOOK & CASINO",
+   "title": "Alike by nature.",
+   "paras": [
+    "Promotions share a structure: welcome offer, deposit match, spins or free bets, similar terms.",
+    "Game pages share providers, mechanics and descriptions. Differ only by name and they **cluster**."
+   ],
+   "test": "List what a player could only learn from this one page."
+  },
+  {
+   "type": "list",
+   "kicker": "THE FIX · IN ORDER",
+   "title": "Fewer, better pages.",
+   "ordered": true,
+   "items": [
+    "Find the status: not indexed, or **duplicate**?",
+    "Merge pages that don't earn their place, and redirect",
+    "Give each remaining page something **only it has**",
+    "Build a hub, link the spokes"
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "DIFFERENTIATE",
+   "title": "What only this page has.",
+   "items": [
+    "**Local pages:** real projects there, local rules, reviews from there",
+    "**Promotions:** exact terms, eligibility, wagering, expiry, how it differs",
+    "**Games:** rules, features and volatility as published, who it suits"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HUB AND SPOKES",
+   "title": "One hub. Specific spokes.",
+   "paras": [
+    "The hub does the comparing and answers the broad query, linking out with descriptive anchors.",
+    "Each spoke links back up and to its nearest siblings. The hub carries the breadth, so spokes can be **specific**."
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "FROM MY WORK",
+   "title": "What I see, repeatedly.",
+   "paras": [
+    "In local SEO, programmatic service and location pages get added to widen service areas. Many never get indexed.",
+    "Same in sportsbook and casino: promos and games must each be clearly different, or they read as copies. Hence **hubs and spokes**."
+   ],
+   "note": "Seen across many sites, not one measured case."
+  },
+  {
+   "type": "list",
+   "kicker": "TRY IT TODAY · 15 MIN",
+   "title": "Check your batch.",
+   "ordered": true,
+   "items": [
+    "In Search Console, filter the Page indexing report by one URL pattern",
+    "Compare **pages indexed** with pages published",
+    "Inspect five missing URLs",
+    "Remove the name from a page. Can you still tell **which one it is**?"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "title": "Which page type isn't indexing?",
+   "ask": "Tell me in the comments.",
+   "sub": "Local pages, promotions or games? I'll point you to the first fix.",
+   "secondary": "Full breakdown, FAQs and sources: first comment.",
+   "url": "bronson.co.za/solutions/why-similar-pages-dont-get-indexed/"
+  }
+ ]
+}
