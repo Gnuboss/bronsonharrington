@@ -5,7 +5,7 @@
   {
    "type": "hook",
    "kicker": "$ diagnose --ai-answers",
-   "title": "Competitors in the AI answer. **You're not.**",
+   "title": "Your rivals are in the AI answer. **You're not.**",
    "sub": "Five usual reasons, in the order to check them."
   },
   {
@@ -88,12 +88,25 @@
    "note": "One site, one niche phrase, several changes at once. Not a promise for a crowded keyword."
   },
   {
+   "type": "list",
+   "kicker": "DO THIS TODAY · 15 MIN",
+   "title": "Run your own check.",
+   "ordered": true,
+   "items": [
+    "Write your **10 to 20** most important buyer questions",
+    "Ask each in ChatGPT, Perplexity and Google, in a private window",
+    "Log who is cited, which pages, and which competitors appear",
+    "Repeat monthly. The **trend** matters more than any one run"
+   ]
+  },
+  {
    "type": "cta",
-   "kicker": "FULL BREAKDOWN",
-   "title": "Causes, fixes, FAQs, sources.",
-   "sub": "Every claim here is sourced on the page.",
-   "url": "bronson.co.za/solutions/why-your-site-isnt-cited-in-ai-answers/",
-   "button": "Link in first comment"
+   "kicker": "YOUR TURN",
+   "title": "Which of these is yours?",
+   "ask": "Tell me in the comments.",
+   "sub": "Eligibility, buried answer, undefined category, weak signals or hidden content. I'll point you to the fix.",
+   "secondary": "Full breakdown, FAQs and sources: first comment.",
+   "url": "bronson.co.za/solutions/why-your-site-isnt-cited-in-ai-answers/"
   }
  ]
 }

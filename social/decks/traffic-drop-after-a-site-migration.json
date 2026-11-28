@@ -31,9 +31,9 @@
    "kicker": "CAUSE 01 · THE COMMON ONE",
    "title": "Everything redirected to the home page",
    "paras": [
-    "Each old page had its own rankings and links. Redirecting them all to one place tells Google **none has a successor**."
+    "Each old page had its own rankings and links. Redirecting them all to one place says **none has a successor**."
    ],
-   "test": "Request every old URL and record where it ends. A long run ending on one page is your cause."
+   "test": "Request each old URL. Many ending on one page is your cause."
   },
   {
    "type": "list",
@@ -87,12 +87,25 @@
    ]
   },
   {
+   "type": "list",
+   "kicker": "DO THIS TODAY · 15 MIN",
+   "title": "Test your redirects.",
+   "ordered": true,
+   "items": [
+    "Export your **old URLs** from the sitemap, logs or CMS",
+    "Request each, record the **status code** and where it ends",
+    "Many ending on one page is the cause",
+    "Compare per-page clicks in Search Console, **before vs after** launch"
+   ]
+  },
+  {
    "type": "cta",
-   "kicker": "FULL BREAKDOWN",
-   "title": "Causes, recovery steps, FAQs.",
-   "sub": "Sourced from Google's own guidance.",
-   "url": "bronson.co.za/solutions/traffic-drop-after-a-site-migration/",
-   "button": "Link in first comment"
+   "kicker": "YOUR TURN",
+   "title": "Where do your old URLs end up?",
+   "ask": "Tell me what you find.",
+   "sub": "Home page, 404, chained or the right page. Share the pattern and I'll tell you the likely cause.",
+   "secondary": "Full breakdown, FAQs and sources: first comment.",
+   "url": "bronson.co.za/solutions/traffic-drop-after-a-site-migration/"
   }
  ]
 }
