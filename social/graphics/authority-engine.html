@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:VT323;src:url(../../public/fonts/vt323.woff2)}
+@font-face{font-family:JB;src:url(../../public/fonts/jetbrains-mono-var.woff2);font-weight:100 800}
+:root{--g:#8EF85C;--paper:#030503;--dim:#5FBF3C;--line:#3F8F28;--amber:#FFB000}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper)}
+.g{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--paper);font-family:JB,monospace;color:var(--g)}
+/* artwork: left strip of the supplied poster (figure + radar), faded into the text panel */
+.art{position:absolute;left:0;top:0;width:505px;height:1350px;background:url(assets/authority-engine-art.png) no-repeat;background-size:auto 1350px;background-position:0 0;-webkit-mask-image:linear-gradient(90deg,#000 72%,transparent 100%);mask-image:linear-gradient(90deg,#000 72%,transparent 100%)}
+.frame{position:absolute;inset:22px;border:2px solid var(--line);pointer-events:none}
+.g::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.2) 0 1px,transparent 1px 4px);z-index:5}
+.panel{position:absolute;left:508px;right:56px;top:56px;bottom:56px;display:flex;flex-direction:column}
+.chip{align-self:flex-end;border:2px solid var(--line);padding:10px 20px;font-size:26px;letter-spacing:.04em}
+h1{font-family:VT323,monospace;font-weight:400;font-size:124px;line-height:.86;margin-top:36px;text-shadow:0 0 24px rgba(142,248,92,.4)}
+.box{margin-top:34px;border:3px solid var(--g);padding:20px 24px;font-family:VT323,monospace;font-size:56px;line-height:.95;color:#EFFFE6}
+.box b{background:var(--g);color:var(--paper);font-weight:400;padding:0 8px}
+ul{list-style:none;margin-top:34px;display:flex;flex-direction:column;gap:22px}
+li{font-size:29px;font-weight:600;display:flex;gap:18px;align-items:center;letter-spacing:.02em}
+li i{flex:none;width:38px;height:38px;border:3px solid var(--g);display:grid;place-items:center;font-style:normal;font-size:28px;line-height:1}
+.note{margin-top:30px;border-top:2px solid var(--line);padding-top:24px;font-size:29px;line-height:1.45;color:#CFFFB8}
+.spacer{flex:1}
+.btn{border:3px solid var(--g);background:rgba(142,248,92,.1);padding:18px 20px;font-family:VT323,monospace;font-size:46px;text-align:center;color:var(--g);letter-spacing:.02em;white-space:nowrap}
+</style>
+<section class="g">
+  <div class="art"></div>
+  <div class="frame"></div>
+  <div class="panel">
+    <div class="chip">&gt; BRONSON.CO.ZA</div>
+    <h1>THE<br>AUTHORITY<br>ENGINE_</h1>
+    <div class="box"><b>90-DAY</b> GROWTH FOR iGAMING OPERATORS &amp; AFFILIATES</div>
+    <ul>
+      <li><i>✓</i>FIX THE LEAKS</li>
+      <li><i>✓</i>WIN NON-BRANDED SEARCH</li>
+      <li><i>✓</i>GET CITED</li>
+    </ul>
+    <p class="note">Built for sign-ups and GGR, not rankings.</p>
+    <div class="spacer"></div>
+    <div class="btn">&gt; GET A FREE AUDIT</div>
+  </div>
+</section>
