@@ -6,6 +6,7 @@ This site is his personal site: field notes, builds (lab) and the Growth OS fram
 
 ## Core pages
 
+- [The Authority Engine](https://bronson.co.za/): 90-day SEO and AI-search programme for licensed sportsbooks, casinos and affiliates; audit video within three business days, month-to-month after 90 days, no ranking guarantees.
 - [Growth Architect, Costa Rica](https://bronson.co.za/growth-architect-costa-rica/): what a Growth Architect is, how it differs from SEO consulting, and the results behind Bronson Harrington's work. Canonical definition page.
 - [Growth OS framework](https://bronson.co.za/framework/): the three-stage method (Foundations, Growth, Domination).
 - [About Bronson Harrington](https://bronson.co.za/about-me/): background, roles and results (Betcris, JazzSports, BetAnySports and others).
