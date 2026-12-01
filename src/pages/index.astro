@@ -96,6 +96,7 @@ const faqs = [
   { q: 'How do you handle compliance and advertising rules?', a: 'Every brief respects your licence and market rules: responsible-gambling messaging, age gating, bonus terms in crawlable text. Your compliance team signs off before anything ships.' },
   { q: 'Which markets do you know?', a: 'South Africa, Latin America and international .com books, plus crypto-friendly operators. I’m based in Costa Rica.' },
   { q: 'What about AI search?', a: 'Players ask ChatGPT and Gemini which books to trust. Those answers lean on reviews, affiliates and press. Closing the verification gap moves rankings and AI recommendations together.' },
+  { q: 'What do I get if you miss a deadline?', a: 'Month one is free. The platform brief and redirect map reach your provider by day 14, and the live sign-up and FTD dashboard is running by day 30. The clock starts when I have Search Console, analytics and a named platform contact. It is never a ranking or link-count guarantee.' },
   { q: 'What happens after 90 days?', a: 'Month to month, or you leave with everything we built: briefs, assets and the dashboard.' },
 ];
 
@@ -168,7 +169,7 @@ const meters = [
         <a href="#apply" class="btn solid">$ work with me</a>
         <a href="#diagnose" class="btn">$ diagnose my errors</a>
       </div>
-      <p class="fine">month 1 free if fewer than 10 revenue fixes found · no lock-in after 90 days · {seatsLine}</p>
+      <p class="fine">month 1 free if I miss day 14 (brief) or day 30 (dashboard) · no lock-in after 90 days · {seatsLine}</p>
     </div>
   </section>
 
@@ -295,7 +296,7 @@ next quarterly za betting &amp; casino research index</pre>
       <div class="refs">
         {testimonials.map((t) => (
           <figure class="panel ref">
-            <blockquote class="soft">{t.quote}</blockquote>
+            <blockquote class="soft">{t.short}</blockquote>
             <figcaption><strong>{t.name}</strong><span class="faint small">{t.role}, {t.company}</span></figcaption>
           </figure>
         ))}
@@ -328,7 +329,8 @@ next quarterly za betting &amp; casino research index</pre>
         </div>
         <aside class="panel guarantee">
           <p class="amber">$ cat guarantee.txt</p>
-          <p>If month one doesn't uncover at least 10 fixes that affect sign-ups or GGR, month one is free.</p>
+          <p>Platform brief and redirect map with your provider by day 14. Live sign-up and FTD dashboard by day 30. Miss either and month one is free.</p>
+          <p class="soft">The clock starts once I have Search Console, analytics and a named platform contact.</p>
           <p>After 90 days: month to month. Every brief, asset and dashboard stays with you.</p>
           <p class="faint">Never a ranking or link-count guarantee. Nobody honest offers one.</p>
         </aside>
