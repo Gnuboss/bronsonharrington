@@ -16,15 +16,18 @@ const tokens = buildTokens(palette);
 interface Props {
   title: string;
   description: string;
+  /** Keep a page out of search results (sample or conversion pages) */
+  noindex?: boolean;
 }
 
-const { title, description } = Astro.props;
+const { title, description, noindex = false } = Astro.props;
 ---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content={tokens['--paper']} />
   <!-- Palette {palette.edition}: {palette.name}. Inline so colours apply before any CSS file loads -->
