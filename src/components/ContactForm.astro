@@ -82,10 +82,48 @@ const thanks = new URL(`/thanks/?src=${location}`, Astro.site).href;
     <div class="control">
       <select id={id('topic')} name="Topic" data-topic>
         {topics.map((t) => (
-          <option value={t.label} data-button={t.button} selected={t.value === selected}>{t.label}</option>
+          <option value={t.label} data-button={t.button} data-kind={t.value} selected={t.value === selected}>{t.label}</option>
         ))}
       </select>
       <svg class="icon chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg>
+    </div>
+  </div>
+
+  <!-- Audit details: shown for the audit topic only. Hidden fields are disabled,
+       so they are neither validated nor sent. Without JS they stay as rendered. -->
+  <div class="audit" data-audit hidden={selected !== 'audit'}>
+    <div class="field" data-field="site">
+      <label for={id('site')}>Your site</label>
+      <div class="control">
+        <input type="text" id={id('site')} name="Site" inputmode="url" autocapitalize="none" spellcheck="false"
+          autocomplete="url" placeholder="yourbrand.com" enterkeyhint="next"
+          aria-describedby={id('site-error')} disabled={selected !== 'audit'} />
+        <svg class="icon ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg>
+        <svg class="icon bad" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 4v5M8 11.5v.5" /></svg>
+      </div>
+      <p class="error" id={id('site-error')} aria-live="polite"></p>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for={id('type')}>You are</label>
+        <div class="control">
+          <select id={id('type')} name="Business type" disabled={selected !== 'audit'}>
+            <option>Licensed operator</option>
+            <option>Affiliate or review site</option>
+            <option>Platform or provider</option>
+            <option>Something else</option>
+          </select>
+          <svg class="icon chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg>
+        </div>
+      </div>
+      <div class="field">
+        <label for={id('market')}>Licensed market <span class="optional">optional</span></label>
+        <div class="control">
+          <input type="text" id={id('market')} name="Market" placeholder="e.g. South Africa, LatAm, .com"
+            enterkeyhint="next" disabled={selected !== 'audit'} />
+        </div>
+      </div>
     </div>
   </div>
 
@@ -393,6 +431,8 @@ const thanks = new URL(`/thanks/?src=${location}`, Astro.site).href;
   .note[hidden] {
     display: none;
   }
+  .audit { display: flex; flex-direction: column; gap: var(--space-2); }
+  .audit[hidden] { display: none; }
   .hp {
     position: absolute;
     left: -9999px;
@@ -428,6 +468,7 @@ const thanks = new URL(`/thanks/?src=${location}`, Astro.site).href;
   const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   const rules: Record<string, (v: string) => string> = {
     name: (v) => (v.trim().length >= 2 ? '' : 'Enter your name'),
+    site: (v) => (/^\S+\.\S{2,}$/.test(v.trim()) ? '' : 'Enter your site, like yourbrand.com'),
     consent: (v) => (v === 'on' ? '' : 'Please tick the box so I can use your details to reply'),
     email: (v) =>
       !v.trim() ? 'Enter your email, so I can reply' : EMAIL.test(v.trim()) ? '' : 'Check your email address',
@@ -455,6 +496,7 @@ const thanks = new URL(`/thanks/?src=${location}`, Astro.site).href;
       let shownError = false; // once an error has shown, re-check as they type
       let completed = false;
       const check = (showErrors: boolean) => {
+        if (input.disabled) return true; // hidden audit fields
         const error = rules[name](value());
         wrap.classList.toggle('is-valid', !error);
         if (!error && !completed) {
@@ -491,9 +533,17 @@ const thanks = new URL(`/thanks/?src=${location}`, Astro.site).href;
     // ---- Topic sets the button label (outcome-led copy per topic) ---------
     const topic = form.querySelector<HTMLSelectElement>('[data-topic]')!;
     const submitLabel = form.querySelector<HTMLElement>('[data-submit-label]')!;
+    const auditBox = form.querySelector<HTMLElement>('[data-audit]')!;
+    const showAudit = () => {
+      const on = topic.selectedOptions[0].dataset.kind === 'audit';
+      auditBox.hidden = !on;
+      auditBox.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input, select').forEach((el) => { el.disabled = !on; });
+    };
     topic.addEventListener('change', () => {
       submitLabel.textContent = topic.selectedOptions[0].dataset.button ?? 'Get a reply';
+      showAudit();
     });
+    showAudit();
 
     // ---- Note: counter, and the compact variant's add-on ------------------
     const noteWrap = form.querySelector<HTMLElement>('[data-note]')!;
