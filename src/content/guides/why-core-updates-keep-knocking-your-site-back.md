@@ -137,6 +137,8 @@ Log update dates beside traffic, and judge progress over months. Google says it 
 
 I treat reputation, authority and trust as the base of organic visibility, not a layer to add after the technical and content work. That is my view, formed over years in iGaming, fintech, health and legal markets, where trust is scrutinised hardest. It now reaches beyond traditional search engines: establishing consistent entity information is, to me, the equivalent of NAP consistency in local search, applied wherever a brand is described, including AI assistants. My position is that a site can be fast, well structured and full of content, and still lose ground in each update if there is little to show who stands behind it, whether it is accurate, and what others say about it.
 
+The nearest example I can show is a launch baseline, not a core-update case. A South African sportsbook I'm working with (anonymised, figures rounded) had a first Search Console export after launch in which every one of 405 queries contained the brand name. People found the site only by searching for it. Nothing outside the brand yet vouched for it strongly enough to rank for a money term. That is the starting point I'd expect to be exposed in an update, and it is why entity, review and press work sits in the first 90 days of my plan. You can see the figures on the [sample client dashboard](/sample-dashboard/).
+
 I'm not publishing a before-and-after case on this page. It is a working position, supported by what Google states about trust and YMYL topics, and it isn't a measured result from one site.
 
 ## The data

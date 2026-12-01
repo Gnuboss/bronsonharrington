@@ -112,7 +112,9 @@ In local SEO I see this regularly. Programmatic service and location pages get a
 
 The same thing shows up in sportsbook and casino content. Promotions are similar by nature, so each has to be clearly differentiated or it reads as a duplicate. Casino game pages need the same separation from one another, so that each game gets its own exposure and none is treated as a copy. That is why I build this content as hubs and spokes.
 
-This is a pattern I've seen across many sites, not one measured case, and I'm not publishing a single before-and-after figure for it. What the Google documents above support is the mechanism: similar pages get clustered, and only one is shown.
+A recent example, from a current engagement with a South African sportsbook (anonymised, figures rounded): the site's promotions came to 51 URLs. That was 17 promotions, each reachable at 3 different URLs, with the terms in images or pop-ups rather than crawlable text. To a search engine that is 17 pages repeated three times, with nothing on the page to tell them apart. The fix I specified was one evergreen URL per promotion type, terms in plain HTML, and a redirect map for the other two. It is in the platform brief for the provider and is not yet shipped, so I have no result to report.
+
+Beyond that example, this is a pattern I've seen across many sites, and I'm not publishing a single before-and-after figure for it. What the Google documents above support is the mechanism: similar pages get clustered, and only one is shown.
 
 ## The data
 
