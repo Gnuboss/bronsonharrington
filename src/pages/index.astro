@@ -9,6 +9,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactForm from '../components/ContactForm.astro';
 import { CONTACT } from '../config/site';
+import { testimonials } from '../data/testimonials';
 
 const base = import.meta.env.BASE_URL;
 const url = 'https://bronson.co.za/';
@@ -61,16 +62,33 @@ const phases = [
 ];
 
 const wins = [
-  { k: '$20M+', v: 'annual revenue from an organic acquisition system across 17 sportsbook and casino properties.', who: 'jazzsports · 2019–2023' },
-  { k: '+200%', v: 'organic traffic and 80% stronger engagement, with GEO/AEO for AI search.', who: 'betanysports · 2024' },
-  { k: '20,000+', v: 'technical issues resolved across a 25,000-page network; organic acquisition doubled.', who: 'betcris · 2018–2019' },
-  { k: '3 mo', v: 'to stabilise and relaunch a failing sportsbook platform.', who: 'weezybet · 2024–2025' },
+  { k: '$20M+', v: 'annual revenue from an organic acquisition system across 17 sportsbook and casino properties.', who: 'jazzsports · organic acquisition · 2019–2023' },
+  { k: '+200%', v: 'organic traffic and 80% stronger engagement, with GEO/AEO for AI search.', who: 'betanysports · SEO lead · 2024' },
+  { k: '20,000+', v: 'technical issues resolved across a 25,000-page network; organic acquisition doubled.', who: 'betcris · SEO manager · 2018–2019' },
+  { k: '3 mo', v: 'to stabilise and relaunch a failing sportsbook platform.', who: 'weezybet · SEO team lead · 2024–2025' },
 ];
 
 const plans = [
   { id: 'operator', flag: '--type=operator', price: usd(PRICE.operator), who: 'For licensed sportsbooks and casinos, especially in their first two years.', items: ['platform-ready briefs and redirect maps', 'promotions, casino and sports architecture', 'quarterly market research index', 'affiliate gap analysis and listing outreach', 'live dashboard on sign-ups and GGR', 'monthly strategy session with your team'] },
   { id: 'affiliate', flag: '--type=affiliate', price: usd(PRICE.affiliate), who: 'For affiliates and review sites fighting for the same money terms.', items: ['money-page and comparison-page audit', 'content briefs built for AI citation', 'entity, author and trust-signal fixes', 'quarterly linkable data asset', 'live dashboard on clicks out and FTDs', 'monthly strategy call'] },
 ];
+
+const fitFor = [
+  'Licensed sportsbooks and casinos, especially in their first two years',
+  'Operators on a turnkey platform, or with a provider that ignores SEO tickets',
+  'Teams paying affiliates for searches they should win themselves',
+  'Affiliates and review sites fighting for the same money terms',
+  'Markets I know: South Africa, Latin America and international .com books',
+];
+const fitNot = [
+  'Unlicensed operators, or anything outside your licence and ad rules',
+  'Players looking for tips or bonuses: this is B2B only',
+  'Anyone who wants a guaranteed ranking or link count',
+  'One-off content with no platform or tracking work',
+];
+
+const payback = (fee: number, cpa: number) => Math.ceil(fee / cpa);
+const DEFAULT_CPA = 100;
 
 const faqs = [
   { q: 'We’re on a turnkey platform. Can SEO even work?', a: 'Yes. Most of my operator work has been on platforms with limits. The trick is specs the provider can implement. I’ve written those briefs for BetConstruct.' },
@@ -166,6 +184,24 @@ const meters = [
     </div>
   </section>
 
+  <!-- FIT: who this is for, and who it isn't -->
+  <section class="sec-band alt" id="fit" aria-labelledby="fit-title">
+    <div class="container">
+      <p class="tag">$ cat ./fit.txt</p>
+      <h2 id="fit-title">Who the Authority Engine is for.</h2>
+      <div class="split fit">
+        <div class="panel">
+          <p class="amber">built for</p>
+          <ul>{fitFor.map((t) => <li>+ {t}</li>)}</ul>
+        </div>
+        <div class="panel">
+          <p class="amber">not for</p>
+          <ul>{fitNot.map((t) => <li>− {t}</li>)}</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 02 · DIAGNOSE -->
   <section class="sec-band" id="diagnose">
     <div class="container">
@@ -238,6 +274,7 @@ const meters = [
       <div class="wins">
         {wins.map((w) => <div class="panel win"><span class="big">{w.k}</span><span class="soft">{w.v}</span><span class="amber small">{w.who}</span></div>)}
       </div>
+      <p class="faint small origin">These results come from roles I held, not from client engagements.</p>
       <div class="panel live">
         <p class="amber">$ tail -f example/za-operator.log</p>
         <p class="faint small">example: the kind of findings week one produces, not a client report</p>
@@ -250,8 +287,24 @@ next quarterly za betting &amp; casino research index</pre>
     </div>
   </section>
 
+  <!-- REFERENCES: people who worked with me -->
+  <section class="sec-band" id="refs" aria-labelledby="refs-title">
+    <div class="container">
+      <p class="tag">$ cat ./references.txt</p>
+      <h2 id="refs-title">What people I've worked with say.</h2>
+      <div class="refs">
+        {testimonials.map((t) => (
+          <figure class="panel ref">
+            <blockquote class="soft">{t.quote}</blockquote>
+            <figcaption><strong>{t.name}</strong><span class="faint small">{t.role}, {t.company}</span></figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- 06 · PRICING -->
-  <section class="sec-band" id="pricing">
+  <section class="sec-band alt" id="pricing">
     <div class="container">
       <p class="tag">$ authority-engine install --type</p>
       <h2>Two engines. {SEATS_TOTAL} seats total.</h2>
@@ -280,11 +333,22 @@ next quarterly za betting &amp; casino research index</pre>
           <p class="faint">Never a ranking or link-count guarantee. Nobody honest offers one.</p>
         </aside>
       </div>
+      <div class="panel payback" data-payback data-fees={`${PRICE.operator},${PRICE.affiliate}`}>
+        <p class="amber">$ payback --cpa</p>
+        <label for="cpa">What you pay per first-time depositor (USD)</label>
+        <input type="number" id="cpa" inputmode="numeric" min="1" step="1" value={DEFAULT_CPA} />
+        <p class="soft" aria-live="polite">
+          At <span data-cpa>${DEFAULT_CPA}</span> per FTD, the operator plan equals
+          <strong data-n0>{payback(PRICE.operator, DEFAULT_CPA)}</strong> FTDs a month and the affiliate plan
+          <strong data-n1>{payback(PRICE.affiliate, DEFAULT_CPA)}</strong>.
+        </p>
+        <p class="faint small">That's arithmetic, not a forecast: the FTDs organic search would need to bring in to cover the fee. It predicts no results.</p>
+      </div>
     </div>
   </section>
 
   <!-- 07 · DASHBOARD -->
-  <section class="sec-band alt">
+  <section class="sec-band">
     <div class="container split center">
       <div>
         <p class="tag">$ top --operator yours</p>
@@ -300,7 +364,7 @@ next quarterly za betting &amp; casino research index</pre>
   </section>
 
   <!-- 08 · FAQ -->
-  <section class="sec-band" id="faq">
+  <section class="sec-band alt" id="faq">
     <div class="container narrow">
       <p class="tag">$ faq --operators</p>
       <h2>Operator questions.</h2>
@@ -316,13 +380,13 @@ next quarterly za betting &amp; casino research index</pre>
   </section>
 
   <!-- 09 · APPLY -->
-  <section class="sec-band alt" id="apply">
+  <section class="sec-band" id="apply">
     <div class="container split">
       <div>
         <p class="tag">$ sudo request-audit</p>
         <h2 class="huge">Ready to deploy?<span class="cursor" aria-hidden="true">_</span></h2>
         <p class="soft">Within three business days: a short video with your branded vs non-branded split, which affiliates outrank you in your own market, the three biggest platform-level gaps, and what I'd patch first.</p>
-        <p class="soft">Include your site and licensed market in the message. B2B only: licensed operators, affiliates and platforms. NDA on request.</p>
+        <p class="soft">B2B only: licensed operators, affiliates and platforms. NDA on request.</p>
         <p class="soft">Or email <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> · {seatsLine}</p>
       </div>
       <div class="panel">
@@ -332,7 +396,7 @@ next quarterly za betting &amp; casino research index</pre>
   </section>
 
   <!-- 10 · ALSO HERE: the rest of the site -->
-  <section class="sec-band" aria-labelledby="also-title">
+  <section class="sec-band alt" aria-labelledby="also-title">
     <div class="container">
       <p class="tag">$ ls ~/bronson</p>
       <h2 id="also-title">Also on this machine.</h2>
@@ -357,6 +421,21 @@ next quarterly za betting &amp; casino research index</pre>
     picks.forEach((p) => p.setAttribute('aria-pressed', String(p === b)));
     diags.forEach((d) => { d.hidden = d.dataset.for !== b.dataset.code; });
   }));
+
+  // Payback: fee divided by CPA, rounded up. Server renders the $100 case.
+  const pb = document.querySelector<HTMLElement>('[data-payback]');
+  if (pb) {
+    const fees = pb.dataset.fees!.split(',').map(Number);
+    const input = pb.querySelector<HTMLInputElement>('#cpa')!;
+    const cpaOut = pb.querySelector<HTMLElement>('[data-cpa]')!;
+    const outs = [pb.querySelector<HTMLElement>('[data-n0]')!, pb.querySelector<HTMLElement>('[data-n1]')!];
+    input.addEventListener('input', () => {
+      const cpa = Number(input.value);
+      const ok = Number.isFinite(cpa) && cpa >= 1;
+      cpaOut.textContent = ok ? '$' + Math.round(cpa) : 'your CPA';
+      outs.forEach((o, i) => { o.textContent = ok ? String(Math.ceil(fees[i] / cpa)) : '?'; });
+    });
+  }
 
   // Plan toggle: operator / affiliate. Without JS both plans stay visible.
   const tabs = document.querySelectorAll<HTMLButtonElement>('.tab');
@@ -387,6 +466,27 @@ next quarterly za betting &amp; casino research index</pre>
     padding: var(--space-4);
   }
   .panel p:last-child { margin-bottom: 0; }
+
+  /* Fit */
+  .fit ul { list-style: none; margin: var(--space-2) 0 0; padding: 0; font-size: var(--text-sm); }
+  .fit li { padding: var(--space-1) 0; border-top: 1px dashed var(--hairline); color: var(--ink-soft); }
+
+  /* References and origin line */
+  .origin { margin: var(--space-2) 0 var(--space-3); }
+  .refs { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-3); }
+  .ref { margin: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+  .ref blockquote { margin: 0; font-size: var(--text-sm); line-height: 1.65; }
+  .ref figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: auto; }
+
+  /* Payback */
+  .payback { margin-top: var(--space-4); max-width: 640px; }
+  .payback label { display: block; font-size: var(--text-sm); color: var(--ink-soft); margin-bottom: var(--space-1); }
+  .payback input {
+    width: 10rem; min-height: 44px; padding: 0 12px; margin-bottom: var(--space-2);
+    background: var(--paper); color: var(--ink); border: 1px solid var(--rule-strong);
+    border-radius: var(--radius); font: inherit;
+  }
+  .payback strong { color: var(--ink); }
 
   .btn {
     display: inline-flex; align-items: center; min-height: 52px; padding: 0 var(--space-3);
