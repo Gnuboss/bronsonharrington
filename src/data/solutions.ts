@@ -55,7 +55,7 @@ export const groups: Group[] = [
     problems: [
       { problem: 'We have landing pages but no depth behind them', fix: 'C04', why: 'The supporting content that makes commercial pages rankable and resilient to updates.' },
       { problem: 'Our publishing started strong, then stalled', fix: 'C01', why: 'A calendar and cadence that compound, instead of a burst followed by silence.' },
-      { problem: "We're stuck on page two", fix: 'C04', why: 'Page-two rankings are usually a topical depth problem; the cluster around the page moves it up.' },
+      { problem: "We're stuck on page two", fix: 'C04', why: 'Page-two rankings are usually a topical depth problem; the cluster around the page moves it up.', guide: 'why-youre-stuck-on-page-two' },
       { problem: 'Nobody outside our site mentions us', fix: 'C03', why: 'Mentions, links and presence across the platforms your audience actually uses.' },
     ],
   },
