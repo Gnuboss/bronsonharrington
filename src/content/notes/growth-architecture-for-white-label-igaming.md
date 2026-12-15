@@ -8,6 +8,8 @@ tags: [igaming, technical seo, aeo]
 
 Most white-label iGaming operators treat organic acquisition as an SEO problem. In my experience it's an architecture problem. The platform underneath, a turnkey stack with a player account management (PAM) database at its core, limits what search engines and AI retrieval systems can see before any content or link work begins.
 
+If you are a platform provider or an operator on one, the practical version of this is on the [SEO for white-label and turnkey iGaming platforms](/for-platform-providers/) page.
+
 This note sets out the component-based approach I use: a server-side pre-rendered satellite layer that sits on top of a legacy PAM setup to improve distribution, lower blended acquisition costs, and make the site visible across modern AI retrieval ecosystems.
 
 ## Three vectors, one architecture

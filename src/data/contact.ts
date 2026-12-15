@@ -20,6 +20,7 @@ export const topics = [
   { value: 'writing', label: 'Something I wrote', button: 'Continue the thread' },
   { value: 'work', label: 'Fractional or project work', button: 'Scope the work' },
   { value: 'advisory', label: 'An advisory or expert call', button: 'Set up the call' },
+  { value: 'platform', label: 'Platform provider: working together', button: 'Start the partner conversation' },
 ] as const;
 
 export type TopicValue = (typeof topics)[number]['value'];
@@ -28,6 +29,7 @@ export function topicForPath(pathname: string): TopicValue {
   if (pathname.startsWith('/notes/') && pathname !== '/notes/') return 'writing';
   if (pathname.startsWith('/lab/')) return 'build';
   if (pathname.startsWith('/framework/')) return 'notes';
+  if (pathname.startsWith('/for-platform-providers/')) return 'platform';
   if (pathname.startsWith('/work-with-me/')) return 'role';
   if (pathname === '/') return 'audit';
   return 'hello';
