@@ -48,7 +48,7 @@ const fmt = (d: Date) => d.toISOString().slice(0, 10);
               <time class="hang-label" datetime={fmt(note.data.date)}>{fmt(note.data.date)}</time>
               <div class="hang-body">
                 <h3>{note.data.title}</h3>
-                <p>{note.data.description}</p>
+                <p>{note.data.excerpt ?? note.data.description}</p>
                 {note.data.tags.length > 0 && <p class="label tags">{note.data.tags.join(' / ')}</p>}
               </div>
             </a>
