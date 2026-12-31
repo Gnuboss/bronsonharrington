@@ -2,6 +2,7 @@
 title: "SEO & AI Search Intelligence for iGaming Operators"
 seoTitle: "SEO & AI Search for iGaming Operators | Bronson"
 description: "A practical briefing for sportsbook and casino teams on Google's core update, ChatGPT search visibility and connecting organic acquisition to first deposits and revenue."
+excerpt: "What should iGaming operators watch as search changes? This briefing covers AI citations, the aftermath of Google’s December core update and practical ways to connect organic visibility with first deposits and revenue."
 date: 2026-12-28
 tags: [SEO, AI search, iGaming, organic growth, attribution]
 draft: false
