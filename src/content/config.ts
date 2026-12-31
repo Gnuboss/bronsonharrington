@@ -10,6 +10,8 @@ const notes = defineCollection({
     seoTitle: z.string().optional(),
     // Used as the meta description (aim for 120-155 characters)
     description: z.string(),
+    // Optional introduction shown on the Field Notes index
+    excerpt: z.string().optional(),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     tags: z.array(z.string()).default([]),
